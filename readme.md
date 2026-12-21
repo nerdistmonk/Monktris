@@ -74,3 +74,7 @@ Monktris/
     ├── scores.c           # High score persistence and initials handling
     └── scores.h           # High score data structures
 ```
+
+## Licensing and Credit
+
+Released under GPL2, designed by R.Shaklfrd, programmed by Google Gemini with additional work by Claude.
