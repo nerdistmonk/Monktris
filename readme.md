@@ -48,33 +48,10 @@ Builds on GCC with cmake
 
 ---
 
-## Project Structure
-
-```
-Monktris/
-├── CMakeLists.txt         # Build configuration and asset staging
-├── README.md              # Project documentation
-├── gamecontrollerdb.txt   # Gamepad mappings database
-├── snd/                   # Vorbis audio tracks (1.ogg, 2.ogg, etc.)
-└── src/
-    ├── main.c             # SDL3 windowing, loop, and input dispatcher
-    ├── tetris_game.c      # Main game state machine and menu flow
-    ├── tetris_game.h      # Memory layout, state registers, and button bitmasks
-    ├── tetris_tables.h    # Mino offsets and orientation lookup tables
-    ├── playfield.c        # Collision detection and playfield buffer ops
-    ├── piece_control.c    # DAS movement, gravity timers, and piece lock
-    ├── spawn_prng.c       # 16-bit LFSR PRNG and piece spawn selection
-    ├── line_clear.c       # 20-frame curtain animation and stack collapse
-    ├── hud_score.c        # BCD arithmetic and statistics counters
-    ├── ppu.c              # Software rendering, mosaic generator, and font
-    ├── ppu.h              # Renderer interface
-    ├── nes_palette.h      # Master 64-color palette and piece colors
-    ├── apu.c              # Vorbis music streaming and procedural synth SFX
-    ├── apu.h              # Audio subsystem interface
-    ├── scores.c           # High score persistence and initials handling
-    └── scores.h           # High score data structures
-```
-
 ## Licensing and Credit
 
 Released under GPL2, designed by R.Shaklfrd, programmed by Google Gemini with additional work by Claude.
+
+Original Tetris concept, design, and programming: Alexey L. Pajitnov
+
+Not associated with The Tetris Company, ELORG or Nintendo.
